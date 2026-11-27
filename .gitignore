@@ -1,0 +1,26 @@
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# Java / Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# Variables y secretos
+.env
+.env.*
+application-local.properties
+
+# Temporales
+node_modules/
+tmp/
+temp/
