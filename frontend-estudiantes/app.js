@@ -1,5 +1,5 @@
 // URL pública del backend desplegado (cámbiala cuando tengas la URL real)
-const API_PUBLICA = 'https://TU-BACKEND.up.railway.app/api/estudiantes';
+const API_PUBLICA = 'https://sistema-gestion-estudiantes-semana14-production.up.railway.app/api/estudiantes';
 // En tu PC usa localhost; publicado usa la URL pública
 const esLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
 const API_URL = esLocal ? 'http://localhost:8080/api/estudiantes' : API_PUBLICA;
